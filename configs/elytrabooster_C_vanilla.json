@@ -1,0 +1,45 @@
+{
+  "Modules": {
+    "elytra booster": {
+      "isEnabled": true,
+      "Mode": "Normal",
+      "Anticheat": "Grim",
+      "Version": "1.18.1",
+      "Speed adaptation": {
+        "value": true,
+        "bind": -1
+      },
+      "Distance from vector": 6.0,
+      "Slowdown strength": 1.0,
+      "speedX": 1.5,
+      "speedY": 1.5,
+      "yaw 0 - 5": 1.5,
+      "pitch 0 - 5": 1.5,
+      "yaw 5 - 10": 1.5,
+      "pitch 5 - 10": 1.5,
+      "yaw 10 - 15": 1.5,
+      "pitch 10 - 15": 1.5,
+      "yaw 15 - 20": 1.5,
+      "pitch 15 - 20": 1.5,
+      "yaw 20 - 25": 1.5,
+      "pitch 20 - 25": 1.5,
+      "yaw 25 - 30": 1.5,
+      "pitch 25 - 30": 1.5,
+      "yaw 30 - 35": 1.5,
+      "pitch 30 - 35": 1.5,
+      "yaw 35 - 40": 1.5,
+      "pitch 35 - 40": 1.5,
+      "yaw 40 - 45": 1.5,
+      "pitch 40 - 45": 1.5,
+      "Safety guard": {
+        "value": true,
+        "bind": -1
+      },
+      "Safety margin": 0.97,
+      "Speed cap": 2.2,
+      "Setback distance": 1.2,
+      "Setback slowdown": 0.7,
+      "Recovery ticks": 40.0
+    }
+  }
+}
